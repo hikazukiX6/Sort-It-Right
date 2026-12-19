@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audience and Solution | Sort It Right</title>
+  <meta name="description" content="Stages 5 and 6: our target audience and the technology solution, with a working item guide and quiz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n-pages.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <span class="tag">Stages 5 and 6</span>
+    <h1>Audience and solution</h1>
+    <p>Who we are designing for, what we chose, and a working preview of it.</p>
+  </div></div>
+
+  <div class="wrap">
+    <section class="block reveal" id="audience" aria-labelledby="h-aud">
+      <h2 id="h-aud">5. Target audience</h2>
+      <div class="grid two">
+        <div class="card accent">
+          <h3>Primary</h3>
+          <p><strong>University students and young adults.</strong> Always on their phones, often living in hostels or shared housing, and quick to share things online.</p>
+        </div>
+        <div class="card accent">
+          <h3>Secondary</h3>
+          <p><strong>Families in flats and condos,</strong> plus parents and older relatives who may need simpler, translated or printed guidance.</p>
+        </div>
+      </div>
+      <div class="grid two" style="margin-top:1.1rem">
+        <div class="card">
+          <h3>Their needs</h3>
+          <ul>
+            <li>A fast answer to "which bin?"</li>
+            <li>Simple visuals and plain words</li>
+            <li>Works on a phone</li>
+            <li>Friendly tone, not preachy</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Their challenges</h3>
+          <ul>
+            <li>Little time and short attention</li>
+            <li>Unclear or changing rules</li>
+            <li>Language barriers</li>
+            <li>Not seeing the impact of one person's effort</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="tech" aria-labelledby="h-tech">
+      <h2 id="h-tech">6. Technology and solution</h2>
+      <p>We compared four options on the Whiteboard.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Option</th><th scope="col">Pros</th><th scope="col">Cons</th></tr></thead>
+          <tbody>
+            <tr><td>Mobile app</td><td>Powerful</td><td>Heavy to build, needs download and install</td></tr>
+            <tr><td>Chatbot (WhatsApp or Telegram)</td><td>Easy to use</td><td>Needs setup</td></tr>
+            <tr class="chosen"><td>Website with guides (chosen)</td><td>No install, easy to share, realistic for our project</td><td>Needs internet, so we add printable material</td></tr>
+            <tr><td>Smart bins with sensors</td><td>Impressive</td><td>Costly and not realistic</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top:1.5rem">Our solution: a multilingual, accessible, mobile-friendly website with guides</h3>
+      <div class="grid three">
+        <div class="card"><h3>Item guide</h3><p>Search an item and see where it goes, with a short tip.</p></div>
+        <div class="card"><h3>Three languages</h3><p>English, Bahasa Malaysia and Chinese, with icons for quick reading.</p></div>
+        <div class="card"><h3>Short guides</h3><p>One-minute how-to videos and myth-versus-reality cards, shared on social media.</p></div>
+        <div class="card"><h3>Accessible design</h3><p>Text-size controls, high contrast, keyboard navigation.</p></div>
+        <div class="card"><h3>Offline option</h3><p>Printable poster and bin stickers for people without internet.</p></div>
+        <div class="card"><h3>Quick quiz</h3><p>A short game that builds the sorting habit.</p></div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="guide" aria-labelledby="h-guide">
+      <h2 id="h-guide" data-i18n="guide_title">Which bin does it go in?</h2>
+      <p class="src" data-i18n="guide_note">Local rules differ by council, so always check with your local council or SWCorp if unsure.</p>
+      <div class="tools">
+        <label for="item-search" class="sr-only" style="position:absolute;left:-999px">Search items</label>
+        <input type="search" id="item-search" data-i18n-ph="guide_search" placeholder="Search an item, e.g. bottle" autocomplete="off">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+      <div class="item-grid" id="item-grid" style="margin-top:1rem" aria-live="polite"></div>
+    </section>
+
+    <section class="block reveal" id="quiz-section" aria-labelledby="h-quiz">
+      <h2 id="h-quiz" data-i18n="quiz_title">Quick quiz: can you sort it right?</h2>
+      <div class="quiz" id="quiz"></div>
+    </section>
+
+    <section class="block reveal" id="myths" aria-labelledby="h-myth">
+      <h2 id="h-myth">Myth vs reality</h2>
+      <p class="src">Tap a card to flip it. These are the kind of posts we plan to share as short videos.</p>
+      <div class="grid three">
+        <div class="myth"><button type="button" aria-pressed="false">
+          <span class="front"><span class="tagline">Myth</span><br><strong>"One item in the wrong bin does not matter."</strong></span>
+          <span class="back" hidden><span class="tagline">Reality</span><br>Dirty or wrong items can spoil a whole batch of otherwise good recycling, so a quick check is worth it.</span>
+        </button></div>
+        <div class="myth"><button type="button" aria-pressed="false">
+          <span class="front"><span class="tagline">Myth</span><br><strong>"Everything with a recycling symbol can go in the bin."</strong></span>
+          <span class="back" hidden><span class="tagline">Reality</span><br>Symbols show what a material is, not what your local collection accepts. Check your council's rules.</span>
+        </button></div>
+        <div class="myth"><button type="button" aria-pressed="false">
+          <span class="front"><span class="tagline">Myth</span><br><strong>"Recycling is only for people who care about the environment."</strong></span>
+          <span class="back" hidden><span class="tagline">Reality</span><br>Separation at source has been compulsory since 2015 in the states that adopted the waste law, and it helps cut what goes to landfill for everyone.</span>
+        </button></div>
+      </div>
+      <p class="btn-row"><a class="btn" href="digital-presence.html">Next: our digital presence plan →</a></p>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
